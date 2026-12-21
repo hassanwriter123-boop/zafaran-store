@@ -1,6 +1,7 @@
 /* تعبئة قاعدة البيانات بالأقسام والمنتجات والمحافظات وحساب المدير.
    التشغيل: npm run db:seed        (يتخطى المنتجات إذا موجودة)
             npm run db:seed -- --force   (يمسح المنتجات والأقسام ويعيد تعبئتها) */
+import { loadEnvConfig } from "@next/env";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
 import { sql } from "drizzle-orm";
@@ -10,6 +11,7 @@ import data from "./seed-data.json";
 
 type P = (typeof data.PRODUCTS)[number];
 
+loadEnvConfig(process.cwd()); // يقرا .env.local محلياً، وعلى Vercel يستخدم متغيرات المشروع
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
 const db = drizzle(pool, { schema: s });
 
