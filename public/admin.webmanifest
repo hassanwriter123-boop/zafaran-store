@@ -1,0 +1,22 @@
+{
+  "name": "إدارة متجر الزعفران",
+  "short_name": "إدارة الزعفران",
+  "description": "لوحة تحكم متجر الزعفران: الطلبات والمنتجات والتقارير.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "/admin",
+  "start_url": "/admin",
+  "scope": "/admin",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a3325",
+  "icons": [
+    { "src": "/icons/admin-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/admin-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/admin-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "الطلبات الجديدة", "url": "/admin/orders?s=pending" },
+    { "name": "المنتجات", "url": "/admin/products" }
+  ]
+}
