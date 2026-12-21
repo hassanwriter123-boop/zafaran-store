@@ -58,7 +58,7 @@ export function CartView({ provinces }: { provinces: Prov[] }) {
   if (!lines.length) {
     return (
       <div className="empty" style={{ maxWidth: 560, margin: "auto" }}>
-        <h2>سلتك فارغة</h2>
+        <h1 style={{ fontSize: "clamp(28px,4vw,40px)" }}>سلتك فارغة</h1>
         <p className="mut">تصفح المنتجات وأضف اللي يعجبك.</p>
         <Link className="btn acc" href="/shop">تسوق الآن</Link>
       </div>
