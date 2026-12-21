@@ -1,5 +1,16 @@
 # متجر الزعفران
 
+<p align="center"><img src="docs/banner.png" alt="متجر الزعفران" width="100%"></p>
+
+<p align="center">متجر إلكتروني عربي كامل للعراق: واجهة للزبائن، ولوحة تحكم تدير منها الطلبات والمنتجات من موبايلك.<br>
+Next.js 16 · PostgreSQL · Drizzle · Tailwind</p>
+
+<p align="center">
+<img src="docs/a-dash.jpg" width="30%" alt="التقارير">
+<img src="docs/a-orders.jpg" width="30%" alt="الطلبات">
+<img src="docs/a-variants.jpg" width="30%" alt="المنتجات والمخزون">
+</p>
+
 متجر إلكتروني عربي (من اليمين لليسار) مبني بـ **Next.js 16 + PostgreSQL + Drizzle ORM**.
 
 ## الموجود بهذي النسخة
