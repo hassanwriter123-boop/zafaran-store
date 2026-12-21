@@ -4,6 +4,7 @@
 import { loadEnvConfig } from "@next/env";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
+import { databaseUrl } from "./url";
 import { sql } from "drizzle-orm";
 import bcrypt from "bcryptjs";
 import * as s from "./schema";
@@ -12,7 +13,7 @@ import data from "./seed-data.json";
 type P = (typeof data.PRODUCTS)[number];
 
 loadEnvConfig(process.cwd()); // يقرا .env.local محلياً، وعلى Vercel يستخدم متغيرات المشروع
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool({ connectionString: databaseUrl() });
 const db = drizzle(pool, { schema: s });
 
 async function main() {
