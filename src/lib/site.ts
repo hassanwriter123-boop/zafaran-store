@@ -5,7 +5,8 @@ export const SITE = {
     "متجر الزعفران: أحذية، ملابس، حقائب، نظارات، عطور، موبايلات وأدوات منزلية. توصيل لكل محافظات العراق والدفع عند الاستلام.",
   hours: "السبت – الخميس، 10 صباحاً – 10 مساءً",
   freeShippingOver: 100000,
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000")).replace(/\/$/, ""),
 };
 
 /** رقم التواصل يجي من لوحة التحكم (الإعدادات)، مو مكتوب بالكود */
